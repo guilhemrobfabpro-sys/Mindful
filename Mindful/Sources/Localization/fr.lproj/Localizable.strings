@@ -1,0 +1,149 @@
+/* Splash */
+"splash.tagline" = "Brisez la boucle — sans culpabilité.";
+
+/* Onboarding */
+"onboarding.getStarted" = "Commencer";
+"onboarding.setupFamily" = "Configurer pour ma famille";
+"onboarding.joinFamily" = "Rejoindre une famille";
+"onboarding.ageConfirmation" = "Je confirme avoir 16 ans ou plus";
+"onboarding.next" = "Suivant";
+"onboarding.skip" = "Passer";
+"onboarding.done" = "Terminé";
+
+/* Onboarding - Welcome */
+"onboarding.welcome.title" = "Bienvenue sur Mindful";
+"onboarding.welcome.subtitle" = "Brisez la boucle du scroll — sans culpabilité, avec méthode.";
+
+/* Onboarding - Account */
+"onboarding.account.title" = "Créez votre compte";
+"onboarding.account.continueApple" = "Continuer avec Apple";
+"onboarding.account.continueGoogle" = "Continuer avec Google";
+"onboarding.account.continueEmail" = "Continuer avec un email";
+"onboarding.account.email" = "Adresse email";
+"onboarding.account.password" = "Mot de passe";
+"onboarding.account.termsAgree" = "J'accepte les Conditions d'Utilisation et la Politique de Confidentialité";
+"onboarding.account.disclaimer" = "Mindful est un outil de bien-être, pas un substitut à un suivi professionnel de santé mentale.";
+
+/* Onboarding - Profile */
+"onboarding.profile.title" = "Personnalisons";
+"onboarding.profile.subtitle" = "3 questions rapides. Pas de mauvaises réponses.";
+"onboarding.profile.situation" = "Comment décririez-vous votre situation ?";
+"onboarding.profile.motivation" = "Qu'est-ce qui vous amène sur Mindful ?";
+"onboarding.profile.apps" = "Quelles apps prennent le plus de votre temps ?";
+
+/* Onboarding - Assessment */
+"onboarding.assessment.title" = "Quelques affirmations rapides";
+"onboarding.assessment.subtitle" = "Dites-nous à quelle fréquence elles s'appliquent à vous.";
+
+/* Onboarding - Goals */
+"onboarding.goals.title" = "Vos objectifs";
+"onboarding.goals.successQuestion" = "À quoi ressemblerait le succès dans 30 jours ?";
+"onboarding.goals.motivationQuestion" = "À quel point êtes-vous motivé(e) à changer maintenant ?";
+"onboarding.goals.barrierQuestion" = "Qu'est-ce qui vous a freiné(e) avant ?";
+
+/* Onboarding - Permissions */
+"onboarding.permissions.title" = "Presque terminé";
+"onboarding.permissions.notificationsTitle" = "Notifications";
+"onboarding.permissions.notificationsDesc" = "Des rappels bienveillants aux moments critiques — jamais culpabilisants.";
+"onboarding.permissions.screenTimeTitle" = "Accès Temps d'Écran";
+"onboarding.permissions.screenTimeDesc" = "Pour détecter quand vous êtes sur le point de scroller et proposer une pause consciente.";
+"onboarding.permissions.enable" = "Activer";
+"onboarding.permissions.later" = "Plus tard";
+
+/* Onboarding - First Session */
+"onboarding.firstSession.title" = "Vous êtes prêt(e) !";
+"onboarding.firstSession.subtitle" = "D'après votre profil, nous avons défini votre premier objectif.";
+"onboarding.firstSession.startMeditation" = "Commencer un exercice de respiration de 2 min";
+
+/* Tabs */
+"tab.today" = "Aujourd'hui";
+"tab.breathe" = "Respirer";
+"tab.progress" = "Progrès";
+"tab.family" = "Famille";
+"tab.settings" = "Réglages";
+
+/* Today */
+"today.greeting" = "Bon%@";
+"today.dailyChallenge" = "Défi du Jour";
+"today.timeReclaimed" = "Temps Récupéré";
+"today.frictionMoments" = "Moments de Friction";
+"today.streak" = "Série";
+"today.quickMeditation" = "Méditation Rapide";
+"today.completed" = "Complétés";
+"today.bypassed" = "Contournés";
+
+/* Meditation */
+"meditation.title" = "Respirer";
+"meditation.minutes" = "%d min";
+"meditation.anchorBreathing" = "Respiration Ancrée (4-7-8)";
+"meditation.grounding" = "Ancrage 5-4-3-2-1";
+"meditation.bodyScan" = "Scan Corporel (Court)";
+"meditation.urgeSurfing" = "Surf de l'Envie";
+"meditation.morningIntention" = "Intention du Matin";
+"meditation.studyReset" = "Reset Études";
+"meditation.sleepWindDown" = "Détente du Soir";
+
+/* Progress */
+"progress.title" = "Progrès";
+"progress.currentStreak" = "Série Actuelle";
+"progress.longestStreak" = "Plus Longue Série";
+"progress.totalReclaimed" = "Total Récupéré";
+"progress.thisWeek" = "Cette Semaine";
+"progress.cbtCompleted" = "TCC Complétées";
+"progress.days" = "jours";
+
+/* Friction */
+"friction.nudge.title" = "Respirez";
+"friction.nudge.message" = "Est-ce intentionnel ?";
+"friction.continueAnyway" = "Continuer";
+"friction.doSomethingElse" = "Je vais faire autre chose";
+"friction.breathing.title" = "Respirons ensemble";
+"friction.breathing.inhale" = "Inspirez";
+"friction.breathing.hold" = "Retenez";
+"friction.breathing.exhale" = "Expirez";
+"friction.cbt.title" = "Faisons le point";
+"friction.timedPause.title" = "Pause Consciente";
+
+/* CBT */
+"cbt.identify" = "Que se passe-t-il en ce moment ?";
+"cbt.notice" = "Quelle est la pensée automatique ?";
+"cbt.reframe" = "Une autre perspective";
+"cbt.choose" = "Que voulez-vous faire ?";
+
+/* Emergency */
+"emergency.title" = "Kit d'Urgence";
+"emergency.breathing" = "Respiration Ancrée";
+"emergency.grounding" = "Exercice d'Ancrage";
+"emergency.contacts" = "Parler à quelqu'un";
+"emergency.resources" = "Ressources de santé mentale";
+
+/* Settings */
+"settings.title" = "Réglages";
+"settings.account" = "Compte";
+"settings.subscription" = "Abonnement";
+"settings.notifications" = "Notifications";
+"settings.appSelection" = "Apps Surveillées";
+"settings.privacy" = "Données & Confidentialité";
+"settings.about" = "À propos de Mindful";
+"settings.signOut" = "Se Déconnecter";
+"settings.deleteAccount" = "Supprimer Mon Compte";
+
+/* Recap */
+"recap.title" = "Votre Journée";
+"recap.minutesReclaimed" = "Vous avez récupéré %d minutes aujourd'hui.";
+"recap.topMoment" = "Meilleur moment";
+"recap.insight" = "Observation";
+"recap.tomorrowChallenge" = "Défi de demain";
+
+/* Family */
+"family.parentDashboard" = "Tableau de Bord Familial";
+"family.inviteCode" = "Code d'Invitation";
+"family.enterCode" = "Entrez le code familial";
+"family.childSummary" = "Résumé du Jour";
+
+/* Premium */
+"premium.title" = "Débloquez Mindful Premium";
+"premium.monthlyPrice" = "%@/mois";
+"premium.annualPrice" = "%@/an";
+"premium.startTrial" = "Essai Gratuit de 7 Jours";
+"premium.restorePurchases" = "Restaurer les Achats";

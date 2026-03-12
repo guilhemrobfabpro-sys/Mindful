@@ -1,0 +1,149 @@
+/* Splash */
+"splash.tagline" = "Break the loop — without guilt.";
+
+/* Onboarding */
+"onboarding.getStarted" = "Get started";
+"onboarding.setupFamily" = "Set up for my family";
+"onboarding.joinFamily" = "Join a family";
+"onboarding.ageConfirmation" = "I confirm I am 16 or older";
+"onboarding.next" = "Next";
+"onboarding.skip" = "Skip";
+"onboarding.done" = "Done";
+
+/* Onboarding - Welcome */
+"onboarding.welcome.title" = "Welcome to Mindful";
+"onboarding.welcome.subtitle" = "Break the scrolling loop — without guilt, with method.";
+
+/* Onboarding - Account */
+"onboarding.account.title" = "Create your account";
+"onboarding.account.continueApple" = "Continue with Apple";
+"onboarding.account.continueGoogle" = "Continue with Google";
+"onboarding.account.continueEmail" = "Continue with email";
+"onboarding.account.email" = "Email address";
+"onboarding.account.password" = "Password";
+"onboarding.account.termsAgree" = "I agree to the Terms of Service and Privacy Policy";
+"onboarding.account.disclaimer" = "Mindful is a wellness tool, not a substitute for professional mental health care.";
+
+/* Onboarding - Profile */
+"onboarding.profile.title" = "Let's personalize";
+"onboarding.profile.subtitle" = "3 quick questions. No wrong answers.";
+"onboarding.profile.situation" = "How would you describe your situation?";
+"onboarding.profile.motivation" = "What brings you to Mindful?";
+"onboarding.profile.apps" = "Which apps take most of your time?";
+
+/* Onboarding - Assessment */
+"onboarding.assessment.title" = "A few quick statements";
+"onboarding.assessment.subtitle" = "Tell us how often they're true for you.";
+
+/* Onboarding - Goals */
+"onboarding.goals.title" = "Your goals";
+"onboarding.goals.successQuestion" = "What would success look like in 30 days?";
+"onboarding.goals.motivationQuestion" = "How motivated are you to change right now?";
+"onboarding.goals.barrierQuestion" = "What has stopped you before?";
+
+/* Onboarding - Permissions */
+"onboarding.permissions.title" = "Almost there";
+"onboarding.permissions.notificationsTitle" = "Notifications";
+"onboarding.permissions.notificationsDesc" = "We'll nudge you at high-risk moments — never in a guilt-trip way.";
+"onboarding.permissions.screenTimeTitle" = "Screen Time Access";
+"onboarding.permissions.screenTimeDesc" = "To detect when you're about to scroll and offer a mindful pause.";
+"onboarding.permissions.enable" = "Enable";
+"onboarding.permissions.later" = "Maybe later";
+
+/* Onboarding - First Session */
+"onboarding.firstSession.title" = "You're all set!";
+"onboarding.firstSession.subtitle" = "Based on your profile, we've set your first goal.";
+"onboarding.firstSession.startMeditation" = "Start a 2-minute breathing exercise";
+
+/* Tabs */
+"tab.today" = "Today";
+"tab.breathe" = "Breathe";
+"tab.progress" = "Progress";
+"tab.family" = "Family";
+"tab.settings" = "Settings";
+
+/* Today */
+"today.greeting" = "Good %@";
+"today.dailyChallenge" = "Daily Challenge";
+"today.timeReclaimed" = "Time Reclaimed";
+"today.frictionMoments" = "Friction Moments";
+"today.streak" = "Streak";
+"today.quickMeditation" = "Quick Meditation";
+"today.completed" = "Completed";
+"today.bypassed" = "Bypassed";
+
+/* Meditation */
+"meditation.title" = "Breathe";
+"meditation.minutes" = "%d min";
+"meditation.anchorBreathing" = "Anchor Breathing (4-7-8)";
+"meditation.grounding" = "5-4-3-2-1 Grounding";
+"meditation.bodyScan" = "Body Scan (Short)";
+"meditation.urgeSurfing" = "Urge Surfing";
+"meditation.morningIntention" = "Morning Intention";
+"meditation.studyReset" = "Study Reset";
+"meditation.sleepWindDown" = "Sleep Wind-Down";
+
+/* Progress */
+"progress.title" = "Progress";
+"progress.currentStreak" = "Current Streak";
+"progress.longestStreak" = "Longest Streak";
+"progress.totalReclaimed" = "Total Reclaimed";
+"progress.thisWeek" = "This Week";
+"progress.cbtCompleted" = "CBT Completed";
+"progress.days" = "days";
+
+/* Friction */
+"friction.nudge.title" = "Take a breath";
+"friction.nudge.message" = "Is this intentional?";
+"friction.continueAnyway" = "Continue";
+"friction.doSomethingElse" = "I'll do something else";
+"friction.breathing.title" = "Let's breathe together";
+"friction.breathing.inhale" = "Breathe in";
+"friction.breathing.hold" = "Hold";
+"friction.breathing.exhale" = "Breathe out";
+"friction.cbt.title" = "Let's check in";
+"friction.timedPause.title" = "Mindful Pause";
+
+/* CBT */
+"cbt.identify" = "What's happening right now?";
+"cbt.notice" = "What's the automatic thought?";
+"cbt.reframe" = "A different perspective";
+"cbt.choose" = "What do you want to do?";
+
+/* Emergency */
+"emergency.title" = "Emergency Kit";
+"emergency.breathing" = "Anchor Breathing";
+"emergency.grounding" = "Grounding Exercise";
+"emergency.contacts" = "Talk to someone";
+"emergency.resources" = "Mental health resources";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.account" = "Account";
+"settings.subscription" = "Subscription";
+"settings.notifications" = "Notifications";
+"settings.appSelection" = "Monitored Apps";
+"settings.privacy" = "Data & Privacy";
+"settings.about" = "About Mindful";
+"settings.signOut" = "Sign Out";
+"settings.deleteAccount" = "Delete My Account";
+
+/* Recap */
+"recap.title" = "Your Day";
+"recap.minutesReclaimed" = "You reclaimed %d minutes today.";
+"recap.topMoment" = "Top moment";
+"recap.insight" = "Insight";
+"recap.tomorrowChallenge" = "Tomorrow's challenge";
+
+/* Family */
+"family.parentDashboard" = "Family Dashboard";
+"family.inviteCode" = "Invite Code";
+"family.enterCode" = "Enter family code";
+"family.childSummary" = "Today's Summary";
+
+/* Premium */
+"premium.title" = "Unlock Mindful Premium";
+"premium.monthlyPrice" = "%@/month";
+"premium.annualPrice" = "%@/year";
+"premium.startTrial" = "Start 7-Day Free Trial";
+"premium.restorePurchases" = "Restore Purchases";
